@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Mohammad Abou Jib 👋</h1>
-<h3 align="center">Software Engineer · Backend, ERP/CRM & VoIP systems · Istanbul</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+%26+infrastructure+engineer;Django+%C2%B7+Odoo+%C2%B7+PostgreSQL+%C2%B7+Docker;Building+CRMs+and+VoIP+systems;Next.js+%2B+Three.js+on+the+side;Currently+learning+Rust+%F0%9F%A6%80" alt="Typing intro"/>
+</p>
 
 <p align="center">
   <a href="mailto:mohammad.aboujib@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -8,14 +10,26 @@
 
 ---
 
-### 🧑‍💻 About me
+### 🧑‍💻 `whoami`
 
-- 🏢 Working as a Software Engineer since 2024: I build and run a company's CRM, calling platform and servers
-- 🎓 Software Engineering at **Üsküdar University** (GPA 3.77 / 4.00)
-- ⚙️ I focus on **backend development and infrastructure**: Django and Odoo apps, PostgreSQL, Linux servers and Asterisk/SIP telephony
-- 🎨 On the front end I build fast, animated sites with **Next.js, React and Three.js**
-- 🦀 Currently learning **Rust**
-- 🌍 Arabic (native) · English (advanced) · Turkish (intermediate)
+```python
+class MohammadAbouJib(SoftwareEngineer):
+    """Backend dev who also likes pretty front ends."""
+
+    location  = "Istanbul, TR"
+    focus     = ["backend", "infrastructure", "ERP/CRM", "VoIP"]
+    stack     = {
+        "backend":  ["Python", "Django", "DRF", "Celery", "Odoo"],
+        "frontend": ["TypeScript", "React", "Next.js", "Three.js"],
+        "infra":    ["PostgreSQL", "Docker", "Linux", "Asterisk/SIP"],
+        "for_fun":  ["Unity", "C#", "Flutter"],
+    }
+    learning  = "Rust 🦀"
+    speaks    = ["ar", "en", "tr"]
+
+    def currently(self) -> str:
+        return "Shipping CRMs, phone systems and servers that stay up at 3am"
+```
 
 ### 🚀 What I've built
 
