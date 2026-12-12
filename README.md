@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohammad Abou Jib 👋</h1>
+<h1 align="center">Hi, I'm Mohammad Abou Jib</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+%26+infrastructure+engineer;Django+%C2%B7+Odoo+%C2%B7+PostgreSQL+%C2%B7+Docker;Building+CRMs+and+VoIP+systems;Next.js+%2B+Three.js+on+the+side" alt="Typing intro"/>
 </p>
