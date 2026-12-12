@@ -4,6 +4,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-abou-jib-342848245/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohammad.aboujib@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/MohammadAbouJib"><img src="https://img.shields.io/github/followers/MohammadAbouJib?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers"/></a>
   <a href="https://ainova360.com"><img src="https://img.shields.io/badge/ainova360.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ainova360.com"/></a>
